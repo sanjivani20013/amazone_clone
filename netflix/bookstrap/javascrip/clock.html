@@ -1,0 +1,88 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="clock.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Digital Clock</h1>
+
+    <div class="clock-container">
+        <div class="clock">
+            <div id="date"></div>
+
+            <div>
+                <span id="time"></span>
+                <span id="ampm"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    function updateClock() {
+        const now = new Date();
+
+        const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+        const day = days[now.getDay()];
+        const date = now.getDate();
+        const month = now.getMonth() + 1;
+        const year = now.getFullYear();
+
+        let hours = now.getHours();
+        let minutes = now.getMinutes();
+        let seconds = now.getSeconds();
+
+        const ampm = hours >= 12 ? "PM" : "AM";
+
+        hours = String(hours).padStart(2, '0');
+        minutes = String(minutes).padStart(2, '0');
+        seconds = String(seconds).padStart(2, '0');
+
+        document.getElementById("date").innerHTML =
+            `${day} ${date}/${month}/${year}`;
+
+        document.getElementById("time").innerHTML =
+            `${hours}:${minutes}:${seconds}`;
+
+        document.getElementById("ampm").innerHTML = ampm;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+    </script>
+
+</body>
+</html>-->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="clock.css">
+</head>
+<body>
+
+    <h1>Digital Clock</h1>
+
+    <div class="container">
+        <div class="clock">
+            <div class="date" id="date">
+                <p>Tuesday 02 06 2026</p>
+            </div>
+            <div class="time" id="time">
+                <p>21:39:45 <sup>PM</sup></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+let a = 23;
+console.log(a);
+
+const b = '123';
+console.log(b);
+

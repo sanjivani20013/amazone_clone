@@ -1,0 +1,165 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.hero{
+  min-height:100vh;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.overlay{
+  min-height:100vh;
+  background:rgba(0,0,0,0.75);
+  padding:40px 20px;
+}
+
+.content{
+  text-align:center;
+  color:white;
+}
+
+.about-title{
+  font-size:4rem;
+  margin-bottom:20px;
+}
+
+.about-text{
+  max-width:900px;
+  margin:0 auto 30px;
+  line-height:1.8;
+  font-size:18px;
+}
+
+.section-title{
+  margin:40px 0 20px;
+  font-size:2rem;
+}
+
+.feature-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-bottom:40px;
+}
+
+.feature-card{
+  width:280px;
+  padding:25px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(10px);
+  transition:0.4s;
+  box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+}
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+  margin:50px 0;
+}
+
+.stat-box{
+  padding:20px 40px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.1);
+}
+
+.stat-box h2{
+  color:#00ffcc;
+  font-size:3rem;
+}
+
+.about-btn{
+  padding:15px 35px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  color:white;
+  font-size:18px;
+  background:linear-gradient(45deg,#00c6ff,#0072ff);
+  transition:0.4s;
+}
+
+.about-btn:hover{
+  transform:scale(1.1);
+}
+
+.footer{
+  margin-top:80px;
+  color:white;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.footer-section{
+  max-width:300px;
+}
+
+.footer-section ul{
+  list-style:none;
+}
+
+.footer-section ul li{
+  margin:10px 0;
+}
+
+.footer-section a{
+  color:white;
+  text-decoration:none;
+}
+
+.footer-section a:hover{
+  color:#00ffcc;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  padding-top:20px;
+  border-top:1px solid rgba(255,255,255,0.2);
+}
+.help-title{
+  font-size:4rem;
+  color:white;
+  margin-bottom:20px;
+}
+
+.help-text{
+  color:white;
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+  font-size:18px;
+}
+
+.help-btn{
+  padding:15px 35px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  color:white;
+  font-size:18px;
+  background:linear-gradient(45deg,#00c6ff,#0072ff);
+  transition:0.4s;
+  margin-top:20px;
+}
+
+.help-btn:hover{
+  transform:scale(1.1);
+}

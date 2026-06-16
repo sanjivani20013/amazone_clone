@@ -1,0 +1,73 @@
+/* Form Container */
+.registratrionform{
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Form Group */
+.formgroup {
+    margin-bottom: 15px;
+}
+
+/* Labels */
+.formgroup label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+/* Input Fields */
+.inputfield {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.inputfield:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Page Background */
+body {
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+}
+.checkbox-group{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input{
+    width: auto;
+}
+
+.checkbox-group label{
+    margin: 0;
+}

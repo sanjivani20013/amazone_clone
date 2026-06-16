@@ -1,0 +1,151 @@
+**{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+.main{
+    height:100vh;
+    background-image:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url("https://assets.nflxext.com/ffe/siteui/vlv3/9d8f5c2e-4b44-4b5c-a6f8-3d89f2d6c77e/web/IN-en-20240527-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 120px;
+}
+
+.logo img{
+    width:160px;
+}
+
+.selectoption{
+    background:transparent;
+    color:white;
+    border:1px solid white;
+    padding:8px 15px;
+    border-radius:4px;
+}
+
+.signin-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:4px;
+    margin-left:10px;
+    cursor:pointer;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:70px;
+    font-weight:900;
+}
+
+.hero h3{
+    margin-top:20px;
+    font-size:25px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:18px;
+}
+
+.email-box{
+    margin-top:25px;
+}
+
+.email-box input{
+    width:380px;
+    padding:16px;
+    background:rgba(0,0,0,0.6);
+    border:1px solid gray;
+    color:white;
+    border-radius:4px;
+    font-size:16px;
+}
+
+.email-box button{
+    padding:16px 28px;
+    background:red;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-size:20px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+/* FAQ */
+
+.Questions{
+    width:80%;
+    margin:50px auto;
+}
+
+.Questions h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.faq-box{
+    background:#2d2d2d;
+    padding:28px;
+    margin-bottom:10px;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.faq-box:hover{
+    background:#414141;
+}
+
+/* Footer */
+
+footer{
+    width:80%;
+    margin:auto;
+    padding:50px 0;
+    color:#b3b3b3;
+}
+
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-top:30px;
+}
+
+.footer-links a{
+    color:#b3b3b3;
+}
+.main{
+    min-height: 100vh;
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/f562aaf4-5dbb-4603-a32b-6ef6c2230136/dh0w8qv-9d8ee6b2-b41a-4681-ab9b-8a227560dc75.jpg/v1/fill/w_1192,h_670,q_70,strp/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mL2Y1NjJhYWY0LTVkYmItNDYwMy1hMzJiLTZlZjZjMjIzMDEzNi9kaDB3OHF2LTlkOGVlNmIyLWI0MWEtNDY4MS1hYjliLThhMjI3NTYwZGM3NS5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.FScrpAAFnKqBVKwe2syeiOww6mfH6avq-DRHZ_uFVNw"); /* तुझ्या image चा path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

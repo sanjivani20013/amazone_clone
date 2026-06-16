@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href=" style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+
+    <!-- icons link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<script>
+function openLocationPopup(){
+    document.getElementById("locationModal").style.display = "flex";
+}
+
+function saveLocation(){
+
+    let location =
+    document.getElementById("locationInput").value;
+
+    if(location.trim() !== ""){
+        document.getElementById("deliver").innerText =
+        "Delivering to " + location;
+    }
+
+    document.getElementById("locationModal").style.display = "none";
+}
+</script>
+<script>
+
+function openSignin(){
+    document.getElementById("signinModal").style.display="flex";
+}
+
+function saveSignin(){
+
+    let email =
+    document.getElementById("signinInput").value;
+
+    if(email.trim() !== ""){
+        alert("Welcome " + email);
+    }
+
+    document.getElementById("signinModal").style.display="none";
+}
+
+</script>
+<script>
+function addToCart(){
+    alert("Product added to cart successfully!");
+}
+</script>
+
+<body>
+
+    <nav class="navbar">
+
+    <div class="logo">
+        <h1>amazon<span>.in</span></h1>
+    </div>
+
+    <div class="location" onclick="openLocationPopup()">
+    <p id="deliver">Delivering to Panjim 403004</p>
+    <h4>
+        <i class="fa-solid fa-location-dot"></i>
+        Update location
+    </h4>
+</div>
+
+<div id="locationModal" class="modal">
+    <div class="modal-content">
+        <h2>📍 Update Location</h2>
+
+        <input type="text" id="locationInput"
+        placeholder="Enter your city">
+
+        <button onclick="saveLocation()">
+            Update
+        </button>
+    </div>
+</div>
+    <div class="search-container">
+
+        <select>
+            <option>All</option>
+        </select>
+
+        <input type="text" placeholder="Search Amazon.in">
+
+        <div class="search-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+    </div>
+
+    <div class="language">
+    <select>
+        <option>English</option>
+        <option>Hindi</option>
+    </select>
+</div>
+
+    <div class="signin" onclick="openSignin()">
+    <p>Hello, sign in</p>
+    <h4>Account & Lists</h4>
+</div>
+    <div id="signinModal" class="modal">
+    <div class="modal-content">
+        <h2>Sign In</h2>
+
+        <input type="email"
+               id="signinInput"
+               placeholder="Enter your email">
+
+        <button onclick="saveSignin()">
+            Sign In
+        </button>
+    </div>
+</div>
+    <div class="returns">
+        <p>Returns</p>
+        <h4>& Orders</h4>
+    </div>
+
+    <div class="cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    Cart (<span id="cartCount">0</span>)
+</div>
+
+</nav>
+<!-- hero section-->
+ </nav>
+<!---
+<section class="hero">
+    <img id="slider"
+    src="https://images-eu.ssl-images-amazon.com/images/G/31/img24/Fresh/GW/BAU/June/PC_Hero_3000x1200._CB795945252_.jpg">
+</section>
+
+<section class="cardsection">
+<!--<section class="hero">
+    <img src="banner.jpg" alt="Amazon Banner">
+</section>-->
+<section class ="cardsection">
+
+            
+    <div class="card">
+        <h1 class="cardtitle"> Revamp your home in style</h1>
+
+
+        
+        <div class="cardimage" style="background-image:url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_decor_1._SY116_CB555624324_.jpg') ;"></div>
+     <button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    
+     <div class="card">
+            <h1>Appliances for your home </h1>
+         <div class="cardimage" style="background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg');"></div>
+    <button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+
+    <div class="card">
+        <h1>lighting solution</h1>
+        <div class="cardimage" style="background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_lighting_2._SY116_CB555624324_.jpg');"></div>
+   <button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+
+    <div class="card">
+        <h1> home storage</h1>
+             
+        <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/1x/final/186x116_Home_storage_1._SY116_CB555624324_.jpg')"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+
+    </div>
+    <div class="card">
+        <h1>home appliances</h1>
+                <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/AmazonBusiness/img26/may/gw/3_186_116_1605._SY116_CB763080337_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    <div class="card">
+        <h1>macrowaves</h1>
+                <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+       <div class="card">
+        <h1>washing machine</h1>
+                <div class=" cardimage" style=" background-image: url('https://m.media-amazon.com/images/I/614BKAYvjIL._AC_UL320_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    
+   <div class="card">
+        <h1>headphones</h1>
+                <div class=" cardimage" style=" background-image: url('https://m.media-amazon.com/images/I/71ndbdVgC7L._AC_SY170_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    <div class="card">
+        <h1>refrigetors</h1>
+                <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    <div class="card">  
+        <h1>home tools</h1>  
+        
+    <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Tools_low_res_V1._SY116_CB549138744_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+</div>
+    <div class="card">
+        <h1>wallpapers</h1>        
+        
+        <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Wallpapers_low_res_V1._SY116_CB549138744_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+    </div>
+    <div class="card">  
+        <h1>Bathroom accessories</h1>     
+         <div class=" cardimage" style=" background-image: url('https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Shower_heads_low_res_V1._SY116_CB549138744_.jpg');"></div>
+<button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+    </button>
+        </div>
+    
+   
+    
+</section>
+<div id="orderModal" class="modal">
+    <div class="modal-content">
+
+        <h2>Order Product</h2>
+
+        <input type="text" placeholder="Product Name">
+
+        <select>
+            <option>Select Size</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+        </select>
+
+        <input type="number" placeholder="Quantity">
+
+        <textarea placeholder="Enter Address"></textarea>
+
+        <select>
+            <option>Payment Method</option>
+            <option>Cash On Delivery</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+        </select>
+
+        <button onclick="confirmOrder()">
+            Place Order
+        </button>
+
+    </div>
+</div>
+<footer>
+
+    <div class="back-top">
+        Back to top
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h4>Get to Know Us</h4>
+            <a href="#">About Amazon</a>
+            <a href="#">Careers</a>
+            <a href="#">Press Releases</a>
+            <a href="#">Amazon Science</a>
+        </div>
+
+        <div>
+            <h4>Connect with Us</h4>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+        </div>
+
+        <div>
+            <h4>Make Money with Us</h4>
+            <a href="#">Sell on Amazon</a>
+            <a href="#">Become an Affiliate</a>
+            <a href="#">Advertise Your Products</a>
+            <a href="#">Amazon Pay</a>
+        </div>
+
+        <div>
+            <h4>Let Us Help You</h4>
+            <a href="#">Your Account</a>
+            <a href="#">Returns Centre</a>
+            <a href="#">100% Purchase Protection</a>
+            <a href="#">Help</a>
+        </div>
+
+    </div>
+
+    <div class="footer-logo">
+        <h2>amazon</h2>
+    </div>
+
+    <div class="footer-bottom">
+        <p>Conditions of Use & Sale | Privacy Notice | Interest-Based Ads</p>
+        <p>© 2026 Amazon Clone. All Rights Reserved.</p>
+    </div>
+
+</footer>  
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    document.querySelectorAll(".cardimage").forEach(function(img){
+
+        img.addEventListener("click", function(){
+
+            document.getElementById("orderModal").style.display = "flex";
+
+        });
+
+    });
+
+});
+
+function confirmOrder(){
+
+    alert("Order Placed Successfully!");
+
+    document.getElementById("orderModal").style.display = "none";
+
+}
+
+</script>   
+<script>
+let count = 0;
+
+function addToCart(){
+    count++;
+    document.getElementById("cartCount").innerText = count;
+}
+</script>
+
+
+<!-- hero srip-->
+<!---- <script>
+
+let images = [
+
+"https://images-eu.ssl-images-amazon.com/images/G/31/img24/Media/Toyfiesta/toys/Desktop_tall_Hero_3000x1200_pools._CB785376404_.jpg",
+"https://images-eu.ssl-images-amazon.com/images/G/31/img24/Fresh/GW/BAU/June/Fresh_PC_Hero_3000x1200.jpg",
+
+"https://images-eu.ssl-images-amazon.com/images/G/31/img25/Home/BAU/GW/Hero_PC.jpg"
+
+];
+
+let index = 0;
+
+setInterval(function(){
+
+    index++;
+
+    if(index >= images.length){
+        index = 0;
+    }
+
+    document.getElementById("slider").src = images[index];
+
+}, 3000);
+
+</script>-->
+
+</body>
+</html>
